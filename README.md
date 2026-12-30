@@ -1,6 +1,6 @@
 # Hi, I'm Revanza Sapta Rabbani 👋
 
-Software Engineering student (D3 RPLA) at Telkom University, aspiring **Software Engineer** focused on backend and web development with PHP, Laravel, and Java, with plans to advance toward a Bachelor's degree (S1) and build reliable, maintainable software systems.
+Software Engineering student Informatics at Telkom University, aspiring **Software Engineer** focused on backend and web development with PHP, Laravel, and Java, with plans to advance toward a Bachelor's degree (S1) and build reliable, maintainable software systems.
 
 ## 🛠️ Core Skills
 
